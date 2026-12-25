@@ -1,0 +1,1 @@
+# skillcamp-patika-odevleri
